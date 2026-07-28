@@ -1,0 +1,130 @@
+html, body {
+    min-height: 100%;
+}
+
+@media (max-width: 1120px) {
+    .hero-grid,
+    .split-grid,
+    .feature-grid,
+    .programs-grid,
+    .testimonial-grid,
+    .gallery-grid,
+    .stats-grid,
+    .faq-grid,
+    .contact-grid,
+    .form-grid,
+    .footer-grid,
+    .director-profile,
+    .ahana-preview,
+    .newsletter-card,
+    .cta-panel {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-highlights,
+    .gallery-filters {
+        grid-template-columns: repeat(2, minmax(0,1fr));
+    }
+}
+
+@media (max-width: 900px) {
+    .navbar {
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+
+    .nav-toggle {
+        display: block;
+    }
+
+    .nav-menu {
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+        padding: 0;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        width: 100%;
+        gap: 16px;
+        background: rgba(255,255,255,0.98);
+        padding: 22px;
+        border-radius: 24px;
+        border: 1px solid rgba(10, 78, 163, 0.08);
+        transform: translateY(-10px);
+        opacity: 0;
+        pointer-events: none;
+        transition: transform 0.25s ease, opacity 0.25s ease;
+    }
+
+    .nav-menu.active .nav-links {
+        opacity: 1;
+        pointer-events: auto;
+        transform: translateY(0);
+    }
+
+    .hero-buttons,
+    .btn-full,
+    .newsletter-form,
+    .floating-actions {
+        flex-direction: column;
+    }
+
+    .hero p,
+    .section-subtitle,
+    .feature-card p,
+    .about-card p,
+    .contact-card p {
+        font-size: 1rem;
+    }
+
+    section {
+        padding: 70px 0;
+    }
+}
+
+@media (max-width: 640px) {
+    .container {
+        width: min(96%, 1000px);
+    }
+
+    .logo {
+        font-size: 1.6rem;
+    }
+
+    .hero h1,
+    .section-title,
+    .director-copy h2,
+    .feature-card h3,
+    .program-card h3 {
+        font-size: clamp(2rem, 8vw, 2.8rem);
+    }
+
+    .hero-highlights,
+    .achievement-grid,
+    .gallery-grid,
+    .stats-grid,
+    .faq-grid,
+    .gallery-grid.masonry-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .nav-links {
+        padding: 18px;
+    }
+
+    .contact-card,
+    .about-card,
+    .program-card,
+    .feature-card,
+    .testimonial-card,
+    .gallery-card-label,
+    .faq-card,
+    .contact-form,
+    .map-embed {
+        padding: 24px;
+        border-radius: 24px;
+    }
+}
