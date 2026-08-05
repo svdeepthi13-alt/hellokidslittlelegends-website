@@ -1,20 +1,16 @@
 const galleryItems = [
-    { id: 1, title: 'Sunlit Campus Courtyard', category: 'Campus', src: 'https://picsum.photos/seed/campus1/800/1100' },
-    { id: 2, title: 'Montessori Activities', category: 'Activities', src: 'https://picsum.photos/seed/activities1/800/950' },
-    { id: 3, title: 'Practical Life Skills', category: 'Practical Life', src: 'https://picsum.photos/seed/practicallife1/800/1050' },
-    { id: 4, title: 'Sensorial Play', category: 'Sensorial', src: 'https://picsum.photos/seed/sensorial1/800/900' },
-    { id: 5, title: 'Language Exploration', category: 'Language', src: 'https://picsum.photos/seed/language1/800/1000' },
-    { id: 6, title: 'Mathematics Discovery', category: 'Mathematics', src: 'https://picsum.photos/seed/math1/800/970' },
-    { id: 7, title: 'Cultural Learning', category: 'Culture', src: 'https://picsum.photos/seed/culture1/800/920' },
-    { id: 8, title: 'STEM Discovery', category: 'STEM', src: 'https://picsum.photos/seed/stem1/800/980' },
-    { id: 9, title: 'School Event Moment', category: 'Events', src: 'https://picsum.photos/seed/events1/800/1080' },
-    { id: 10, title: 'Sports Day Fun', category: 'Sports', src: 'https://picsum.photos/seed/sports1/800/940' },
-    { id: 11, title: 'Summer Camp Adventure', category: 'Summer Camp', src: 'https://picsum.photos/seed/summercamp1/800/1020' },
-    { id: 12, title: 'Day Care Comfort', category: 'Day Care', src: 'https://picsum.photos/seed/daycare1/800/1000' },
-    { id: 13, title: 'Campus Library', category: 'Campus', src: 'https://picsum.photos/seed/campus2/800/930' },
-    { id: 14, title: 'Practical Life Workshop', category: 'Practical Life', src: 'https://picsum.photos/seed/practicallife2/800/1060' },
-    { id: 15, title: 'Language Circle Time', category: 'Language', src: 'https://picsum.photos/seed/language2/800/1010' },
-    { id: 16, title: 'STEM Exploration Table', category: 'STEM', src: 'https://picsum.photos/seed/stem2/800/980' }
+    { id: 1, title: 'Montessori Activity', category: 'Montessori Activities', src: 'assets/teachers/ashwini.png' },
+    { id: 2, title: 'Learning Circle', category: 'Classroom Learning', src: 'assets/teachers/sravanthi.png' },
+    { id: 3, title: 'Sensorial Exploration', category: 'Sensorial Activities', src: 'assets/teachers/ashwini.png' },
+    { id: 4, title: 'Practical Life', category: 'Practical Life', src: 'assets/teachers/sravanthi.png' },
+    { id: 5, title: 'Art & Craft', category: 'Art & Craft', src: 'assets/teachers/ashwini.png' },
+    { id: 6, title: 'Outdoor Play', category: 'Outdoor Play', src: 'assets/teachers/sravanthi.png' },
+    { id: 7, title: 'Celebration Morning', category: 'Celebrations', src: 'assets/teachers/ashwini.png' },
+    { id: 8, title: 'School Event', category: 'Events', src: 'assets/teachers/sravanthi.png' },
+    { id: 9, title: 'Sports Time', category: 'Sports', src: 'assets/teachers/ashwini.png' },
+    { id: 10, title: 'Campus View', category: 'Campus', src: 'assets/centerdirector/s.vdeepthi.jpg' },
+    { id: 11, title: 'Parent Participation', category: 'Parent Participation', src: 'assets/teachers/sravanthi.png' },
+    { id: 12, title: 'Daycare Routine', category: 'Daycare Activities', src: 'assets/teachers/ashwini.png' }
 ];
 
 const galleryGrid = document.getElementById('galleryGrid');

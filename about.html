@@ -19,7 +19,7 @@
   "@context": "https://schema.org",
   "@type": "School",
   "name": "Hello Kids Little Legends Preschool & Day Care",
-  "description": "Premium Montessori preschool and day care in Gundlapochampally, Hyderabad, focused on holistic development, safety, and family partnership.",
+  "description": "Premium Montessori preschool and day care in Gundlapochampally, Kompally, Hyderabad, focused on holistic development, safety, and family partnership.",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "H-No.4-179/5, 1st floor, Near Aparna Kanopy Villas Lane",
@@ -28,13 +28,234 @@
     "addressCountry": "IN"
   },
   "telephone": [
-    "+917207311717",
-    "+919014983295"
+    "+91 72073 11717",
+    "+91 90149 83295"
   ],
   "email": "hellokidslittlelegends@gmail.com",
   "url": "https://hellokidslittlelegends.in"
 }
 </script>
+    <style>
+        .about-director-wrap {
+            padding: 30px 0 0;
+        }
+
+        .director-message-card {
+            background: rgba(255,255,255,0.18);
+            border: 1px solid rgba(255,255,255,0.24);
+            box-shadow: 0 26px 60px rgba(10, 32, 70, 0.18);
+            border-radius: 32px;
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            overflow: hidden;
+        }
+
+        .director-message-inner {
+            display: grid;
+            grid-template-columns: 360px 1fr;
+            gap: 32px;
+            align-items: stretch;
+            padding: 28px;
+        }
+
+        .director-photo-panel {
+            position: relative;
+            min-height: 470px;
+            border-radius: 26px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(13, 35, 72, 0.18);
+            background: linear-gradient(135deg, rgba(23,63,122,0.1), rgba(212,175,55,0.08));
+        }
+
+        .director-photo-panel img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .director-badge {
+            position: absolute;
+            left: 20px;
+            bottom: 20px;
+            background: rgba(8, 28, 58, 0.72);
+            color: #fff;
+            border: 1px solid rgba(255,255,255,0.18);
+            padding: 10px 16px;
+            border-radius: 999px;
+            font-size: 0.75rem;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            font-weight: 700;
+        }
+
+        .director-copy-panel {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 12px 6px 12px 0;
+        }
+
+        .director-name {
+            font-size: clamp(2.2rem, 3vw, 3rem);
+            color: var(--primary);
+            line-height: 1.1;
+            margin: 12px 0 8px;
+            font-family: 'Cormorant Garamond', serif;
+        }
+
+        .director-credentials {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 18px;
+        }
+
+        .director-credentials span {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 8px 14px;
+            border-radius: 999px;
+            background: rgba(212,175,55,0.12);
+            border: 1px solid rgba(212,175,55,0.2);
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 0.8rem;
+            letter-spacing: 0.04em;
+        }
+
+        .director-message-text {
+            color: var(--text);
+            line-height: 1.9;
+            margin-bottom: 18px;
+            font-size: 1.04rem;
+        }
+
+        .director-signature {
+            margin-top: 12px;
+            padding-top: 18px;
+            border-top: 1px solid rgba(23,63,122,0.12);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .signature-label {
+            font-size: 0.8rem;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--muted);
+            margin-bottom: 6px;
+        }
+
+        .signature-mark {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2.2rem;
+            color: var(--primary);
+            letter-spacing: 0.04em;
+            font-weight: 700;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 26px;
+            margin-top: 10px;
+        }
+
+        .team-card {
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            background: rgba(255,255,255,0.92);
+            border: 1px solid rgba(23,63,122,0.08);
+            border-radius: 28px;
+            box-shadow: 0 18px 42px rgba(17, 39, 77, 0.08);
+            overflow: hidden;
+            transition: transform 0.28s ease, box-shadow 0.28s ease;
+        }
+
+        .team-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 26px 54px rgba(17, 39, 77, 0.12);
+        }
+
+        .team-card img {
+            width: 100%;
+            aspect-ratio: 4 / 5;
+            object-fit: cover;
+            display: block;
+            background: #f7f4ed;
+        }
+
+        .team-card-content {
+            display: flex;
+            flex: 1;
+            flex-direction: column;
+            padding: 24px 22px 26px;
+        }
+
+        .team-card .role-tag {
+            display: inline-flex;
+            align-self: flex-start;
+            margin-bottom: 14px;
+            padding: 8px 12px;
+            border-radius: 999px;
+            background: rgba(23,63,122,0.06);
+            color: var(--primary);
+            font-size: 0.74rem;
+            font-weight: 700;
+            letter-spacing: 0.04em;
+        }
+
+        .team-card h3 {
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+
+        .team-card .designation {
+            color: var(--accent);
+            font-weight: 700;
+            font-size: 0.82rem;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+        }
+
+        .team-card p {
+            margin-top: auto;
+            color: var(--muted);
+            line-height: 1.8;
+        }
+
+        @media (max-width: 900px) {
+            .director-message-inner {
+                grid-template-columns: 1fr;
+                padding: 20px;
+            }
+
+            .director-photo-panel {
+                min-height: 420px;
+            }
+
+            .team-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 600px) {
+            .team-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .director-signature {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+    </style>
 </head>
 <body>
 <header class="site-header">
@@ -66,105 +287,170 @@
         <div class="container text-center">
             <span class="eyebrow">About Us</span>
             <h1>Welcome to Hello Kids Little Legends Preschool & Day Care</h1>
-            <p class="section-subtitle">A nurturing American Montessori Curriculum preschool where thoughtful learning meets joyful discovery, caring guidance, and family connection.</p>
+            <p class="section-subtitle">A nurturing Montessori preschool where authentic learning, purposeful technology, and joyful daily experiences help children grow with confidence and compassion.</p>
         </div>
     </section>
-    <section class="section section-light">
-        <div class="container">
+
+    <section class="section section-light about-director-wrap">
+        <div class="container reveal">
             <div class="section-header text-center">
-                <p class="eyebrow">Our Story</p>
-                <h2 class="section-title">Hello Kids Little Legends Preschool & Day Care in Gundlapochampally: built for mindful early learning</h2>
-                <p class="section-subtitle">Since December 2024, we have delivered the American Montessori Curriculum with safe classrooms, joyful learning, and meaningful family partnership.</p>
+                <p class="eyebrow">Director's Message</p>
+                <h2 class="section-title">A welcome from our founder and centre director</h2>
             </div>
-            <div class="split-grid">
-                <div>
-                    <p>Every child brings curiosity, personality, and promise. Our Montessori preschool embraces those qualities with structured exploration, compassionate mentorship, and carefully designed learning experiences.</p>
-                    <p>Families rely on us for secure, welcoming classrooms, clear communication, and a Montessori program that balances discovery with early skill building.</p>
-                </div>
-                <div>
-                    <div class="about-card">
-                        <h3>Our Mission</h3>
-                        <p>To deliver the American Montessori Curriculum through safe spaces, warm mentorship, and joyful daily learning for every child.</p>
+            <div class="director-message-card">
+                <div class="director-message-inner">
+                    <div class="director-photo-panel">
+                        <img src="assets/centerdirector/s.vdeepthi.jpg" alt="Vijaya Deepthi, Founder and Centre Director" loading="lazy">
+                        <div class="director-badge">Founder &amp; Centre Director</div>
                     </div>
-                    <div class="about-card">
-                        <h3>Our Vision</h3>
-                        <p>To be the trusted preschool and day care in Hyderabad for families who want independence, confidence, and caring support from the earliest years.</p>
+                    <div class="director-copy-panel">
+                        <h3 class="director-name">Vijaya Deepthi</h3>
+                        <div class="director-credentials">
+                            <span>MBA</span>
+                            <span>B.Ed.</span>
+                            <span>Founder &amp; Centre Director</span>
+                        </div>
+                        <p class="director-message-text">Welcome to Hello Kids Little Legends Preschool &amp; Day Care, where every child is seen, valued, and encouraged to grow with confidence and joy. We believe that the early years are a sacred foundation for lifelong learning, and our responsibility is to create a space where children feel safe, inspired, and deeply supported in their natural curiosity. Our Montessori-inspired approach helps children become independent, compassionate, and resilient learners who are ready to explore the world with wonder and purpose.</p>
+                        <p class="director-message-text">At Little Legends, we blend academic preparation with emotional security, creativity, and practical life skills so that each child develops strong foundations in learning, character, and belonging. We are committed to nurturing the whole child—mind, heart, and spirit—through meaningful experiences, warm relationships, and a thoughtfully prepared environment.</p>
+                        <p class="director-message-text">We invite families to partner with us in this journey, where education is not just about achievement but about building confidence, curiosity, and a lifelong love for learning. Thank you for trusting us with your child’s early years. We look forward to walking this beautiful journey together.</p>
+                        <div class="director-signature">
+                            <div>
+                                <div class="signature-label">With warmth and care,</div>
+                                <div class="signature-mark">Vijaya Deepthi</div>
+                            </div>
+                            <div class="signature-label">Founder &amp; Centre Director</div>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
-    <section class="section">
-        <div class="container">
+
+    <section class="section section-light">
+        <div class="container reveal">
             <div class="section-header text-center">
-                <p class="eyebrow">What We Believe</p>
-                <h2 class="section-title">Learning should be playful, purposeful, and personal</h2>
-                <p class="section-subtitle">Our American Montessori Curriculum experience encourages children to ask questions, explore ideas, and feel respected every day.</p>
+                <p class="eyebrow">Vision</p>
+                <h2 class="section-title">Our Vision</h2>
             </div>
-            <div class="feature-grid">
-                <div class="feature-card">
-                    <i class="fa-solid fa-heart"></i>
-                    <h3>Child-centered care</h3>
-                    <p>We honor each child’s pace with warm attention, flexible routines, and supportive encouragement.</p>
-                </div>
-                <div class="feature-card">
-                    <i class="fa-solid fa-lightbulb"></i>
-                    <h3>Curiosity-first learning</h3>
-                    <p>Interactive classroom materials and meaningful play help children discover new ideas naturally.</p>
-                </div>
-                <div class="feature-card">
-                    <i class="fa-solid fa-users"></i>
-                    <h3>Community connections</h3>
-                    <p>Families and teachers work together to support children’s growth, celebrate milestones, and build trust.</p>
-                </div>
+            <div class="premium-hero-box">
+                <p>To be a leading early childhood education institution that nurtures confident, compassionate, and independent lifelong learners through authentic Montessori principles, innovative teaching practices, and purposeful technology integration. Inspired by the philosophy of the American Montessori Society, we strive to create an inclusive learning community where every child is empowered to discover their unique potential, develop a love for learning, and become a responsible global citizen.</p>
             </div>
         </div>
     </section>
-    <section class="section section-light">
-        <div class="container">
+
+    <section class="section section-secondary">
+        <div class="container reveal">
             <div class="section-header text-center">
-                <p class="eyebrow">Our Values</p>
-                <h2 class="section-title">Guiding principles for early learning</h2>
-                <p class="section-subtitle">Our core values are Safety, Love, Respect, Creativity, Confidence, Leadership, and Individual Attention.</p>
+                <p class="eyebrow">Mission</p>
+                <h2 class="section-title">Our Mission</h2>
             </div>
-            <div class="feature-grid">
-                <div class="feature-card">
-                    <i class="fa-solid fa-handshake-angle"></i>
-                    <h3>Respect</h3>
-                    <p>We listen, honor feelings, and create a respectful environment for children and families.</p>
-                </div>
-                <div class="feature-card">
-                    <i class="fa-solid fa-sparkles"></i>
-                    <h3>Creativity</h3>
-                    <p>Every child is encouraged to explore, imagine, and express ideas in meaningful ways.</p>
-                </div>
-                <div class="feature-card">
-                    <i class="fa-solid fa-shield-alt"></i>
-                    <h3>Safety</h3>
-                    <p>Safe spaces and structured guidance help children feel secure while they learn.</p>
-                </div>
-                <div class="feature-card">
+            <div class="mission-grid">
+                <article class="feature-card glass-card">
+                    <i class="fa-solid fa-shield-heart"></i>
+                    <h3>Safe & Joyful Learning</h3>
+                    <p>At Hello Kids Little Legends, our mission is to provide a safe, joyful, and stimulating Montessori learning environment that nurtures the intellectual, emotional, social, physical, and creative development of every child.</p>
+                </article>
+                <article class="feature-card glass-card">
                     <i class="fa-solid fa-seedling"></i>
-                    <h3>Confidence</h3>
-                    <p>We nurture independence, self-belief, and steady progress with thoughtful, child-centered learning.</p>
-                </div>
+                    <h3>Child-Centered Growth</h3>
+                    <p>We are committed to encouraging curiosity, creativity, independence, and critical thinking through hands-on exploration and purposeful learning.</p>
+                </article>
+                <article class="feature-card glass-card">
+                    <i class="fa-solid fa-brain"></i>
+                    <h3>Thoughtful Innovation</h3>
+                    <p>We integrate age-appropriate AI-assisted learning tools and emerging educational technologies to enrich creativity, communication, and problem-solving while preserving the human-centered Montessori approach.</p>
+                </article>
+                <article class="feature-card glass-card">
+                    <i class="fa-solid fa-people-group"></i>
+                    <h3>Family Partnership</h3>
+                    <p>We foster strong partnerships with families to support every child's holistic growth and lifelong success.</p>
+                </article>
+                <article class="feature-card glass-card">
+                    <i class="fa-solid fa-earth-americas"></i>
+                    <h3>Global Readiness</h3>
+                    <p>We build confident, resilient, empathetic, and socially responsible individuals prepared to thrive in an ever-evolving global world.</p>
+                </article>
+                <article class="feature-card glass-card">
+                    <i class="fa-solid fa-award"></i>
+                    <h3>Excellence & Care</h3>
+                    <p>We maintain the highest standards of safety, care, ethics, and educational excellence through continuous innovation and professional development.</p>
+                </article>
             </div>
         </div>
     </section>
+
+    <section class="section section-primary">
+        <div class="container reveal">
+            <div class="section-header text-center white-text">
+                <p class="eyebrow">Educational Philosophy</p>
+                <h2 class="section-title">Educational Philosophy</h2>
+            </div>
+            <div class="philosophy-panel">
+                <p>We believe that every child is naturally curious, capable, and eager to learn when provided with a nurturing environment that respects their individuality and developmental journey.</p>
+                <p>Guided by the principles of the American Montessori Society, we create thoughtfully prepared environments where children learn through exploration, meaningful experiences, and self-directed discovery. Our educators serve as facilitators who inspire independence, confidence, collaboration, creativity, and respect for others.</p>
+                <p>Recognizing the evolving world children will inherit, we thoughtfully incorporate AI-enhanced educational experiences, digital literacy, and innovative learning technologies in age-appropriate ways that complement—not replace—hands-on Montessori learning. This balanced approach equips children with essential 21st-century skills, including communication, creativity, collaboration, critical thinking, adaptability, and responsible technology use.</p>
+                <p>At Hello Kids Little Legends, we believe that nurturing the whole child today builds compassionate leaders, innovative thinkers, and confident lifelong learners for tomorrow.</p>
+            </div>
+        </div>
+    </section>
+
     <section class="section section-light">
-        <div class="container director-profile">
-            <div class="director-photo"></div>
-            <div class="director-copy">
-                <p class="eyebrow">Director Message</p>
-                <h2>Vijaya Deepthi</h2>
-                <p>Leading Hello Kids Little Legends Preschool & Day Care in Gundlapochampally since December 2024, I bring experience in early childhood programs, family partnership, and safe, nurturing learning environments.</p>
-                <p class="director-email"><a href="mailto:vijayadeepthi@hellokidslittlelegends.in">vijayadeepthi@hellokidslittlelegends.in</a></p>
-                <p>My work focuses on building innovative learning environments with AI/LLM integrations, rigorous execution frameworks, and value-driven solutions that serve children, families, and institutions equally.</p>
-                <ul class="director-list">
-                    <li><strong>Certifications: PRINCE2, ITIL v4, Six Sigma, RPA, ACP, Scrum, Coursiv</strong></li>
-                    <li><strong>Experience in Healthcare RCM/EHR, Salesforce, ServiceNow, HL7, CRM 365, and data migrations</strong></li>
-                    <li><strong>Background in IT e-learning, mobile/portal gaming, full-stack delivery, DevOps, Jira, Kanban, GitHub, Confluence, and AI tools</strong></li>
-                </ul>
+        <div class="container reveal">
+            <div class="section-header text-center">
+                <p class="eyebrow">Core Values</p>
+                <h2 class="section-title">Our Core Values</h2>
+            </div>
+            <div class="value-grid">
+                <article class="value-card"><span>Child First</span></article>
+                <article class="value-card"><span>Respect for Individuality</span></article>
+                <article class="value-card"><span>Montessori Excellence</span></article>
+                <article class="value-card"><span>Learning Through Discovery</span></article>
+                <article class="value-card"><span>Innovation with Purpose</span></article>
+                <article class="value-card"><span>Integrity & Trust</span></article>
+                <article class="value-card"><span>Compassion & Inclusion</span></article>
+                <article class="value-card"><span>Creativity & Curiosity</span></article>
+                <article class="value-card"><span>Parent Partnership</span></article>
+                <article class="value-card"><span>Lifelong Learning</span></article>
+                <article class="value-card"><span>Responsible Technology Integration</span></article>
+                <article class="value-card"><span>Global Citizenship</span></article>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-light">
+        <div class="container reveal">
+            <div class="section-header text-center">
+                <p class="eyebrow">Meet Our Learning Family</p>
+                <h2 class="section-title">A dedicated team guiding each child with care</h2>
+            </div>
+            <div class="team-grid">
+                <article class="team-card">
+                    <img src="assets/teachers/ashwini.png" alt="Montessori and Early Childhood Educator" loading="lazy">
+                    <div class="team-card-content">
+                        <div class="role-tag">Montessori &amp; Early Childhood Educators</div>
+                        <h3>Ashwini</h3>
+                        <div class="designation">Montessori Educator</div>
+                        <p>Ashwini creates calm, engaging learning experiences that help children build independence, confidence, and joyful academic curiosity.</p>
+                    </div>
+                </article>
+                <article class="team-card">
+                    <img src="assets/teachers/sravanthi.png" alt="Child Care Assistant" loading="lazy">
+                    <div class="team-card-content">
+                        <div class="role-tag">Child Care Assistants</div>
+                        <h3>Sravanthi</h3>
+                        <div class="designation">Child Care Assistant</div>
+                        <p>Sravanthi brings warmth, consistency, and attentive care to the daily routine, helping children feel safe and supported throughout the day.</p>
+                    </div>
+                </article>
+                <article class="team-card">
+                    <img src="assets/teachers/ashwini.png" alt="Activity Coordinator Team" loading="lazy">
+                    <div class="team-card-content">
+                        <div class="role-tag">Activity Coordinators Team</div>
+                        <h3>Learning Activity Team</h3>
+                        <div class="designation">Activity Coordinator</div>
+                        <p>Our activity coordinators design playful, purposeful experiences that encourage creativity, movement, teamwork, and healthy social development.</p>
+                    </div>
+                </article>
             </div>
         </div>
     </section>
@@ -177,8 +463,8 @@
         </div>
         <div>
             <h3>Contact</h3>
-            <p><a href="tel:+917207311717">+91 72073 11717</a></p>
-            <p><a href="tel:+919014983295">+91 90149 83295</a></p>
+            <p><a href="tel:+91 72073 11717">+91 72073 11717</a></p>
+            <p><a href="tel:+91 90149 83295">+91 90149 83295</a></p>
             <p><a href="mailto:hellokidslittlelegends@gmail.com">hellokidslittlelegends@gmail.com</a></p>
         </div>
         <div>
@@ -194,7 +480,7 @@
         <div>
             <h3>Visit Us</h3>
             <p>H-No.4-179/5, 1st floor, Near Aparna Kanopy Villas Lane</p>
-            <p>Gundlapochampally, Hyderabad, Telangana</p>
+            <p>Gundlapochampally, Kompally, Hyderabad</p>
             <p>Mon – Fri: 8:30 AM – 5:30 PM</p>
         </div>
     </div>
